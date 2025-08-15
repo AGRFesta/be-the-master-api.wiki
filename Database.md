@@ -15,7 +15,7 @@ Enums are used to strictly control allowed values for games (`game_enum`), embed
 
 ---
 
-## ER Diagram (Mermaid)
+## Entity–Relationship Diagram
 
 ```mermaid
 erDiagram
