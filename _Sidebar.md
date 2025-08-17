@@ -1,5 +1,5 @@
 [[REST API]] 
  
-- [[Chunks]]  
+- [[Chunks API]]  
 
 [[Database]]  
